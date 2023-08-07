@@ -2,7 +2,7 @@
 // Project: vascoptorres.Main
 // File: TowerListController.cs
 // Created: 06/08/2023 10:15
-// Last edited: 06/08/2023 11:10
+// Last edited: 07/08/2023 11:26
 
 using System.Collections.Generic;
 using UnityEngine;
@@ -16,6 +16,9 @@ public class TowerListController : MonoBehaviour{
 
     [SerializeField]
     private GameObject _towerButtonPrefab;
+
+    [SerializeField]
+    private TowerPlacementController _towerPlacementController;
 
     public List<TowerSO> AvailableTowersList{
         get => _availableTowers;
@@ -40,7 +43,7 @@ public class TowerListController : MonoBehaviour{
         CleanList();
         foreach (TowerSO tower in _availableTowers){
             GameObject towerButton = Instantiate(TowerButtonPrefab, ListTransform);
-            towerButton.GetComponent<TowerButton>().Initialize(tower);
+            towerButton.GetComponent<TowerButton>().Initialize(tower, _towerPlacementController);
         }
     }
 

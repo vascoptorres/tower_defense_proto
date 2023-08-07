@@ -24,7 +24,7 @@ MonoBehaviour:
     - Name: _towerLevelDetails
       Entry: 7
       Data: 0|System.Collections.Generic.Dictionary`2[[System.Int32, mscorlib],[TowerLevelDetails,
-        Assembly-CSharp]], mscorlib
+        vascoptorres.Main]], mscorlib
     - Name: comparer
       Entry: 7
       Data: 1|System.Collections.Generic.GenericEqualityComparer`1[[System.Int32,
@@ -43,7 +43,7 @@ MonoBehaviour:
       Data: 1
     - Name: $v
       Entry: 7
-      Data: 2|TowerLevelDetails, Assembly-CSharp
+      Data: 2|TowerLevelDetails, vascoptorres.Main
     - Name: _damage
       Entry: 3
       Data: 1
@@ -73,3 +73,4 @@ MonoBehaviour:
       Data: 
   _name: Clay
   _sprite: {fileID: 21300000, guid: 01b20a34ee9a22c43a8b82870efc4ad8, type: 3}
+  _gamePrefab: {fileID: 6891984696755095612, guid: 4efdf43598828624d8f90336031d4dcd, type: 3}

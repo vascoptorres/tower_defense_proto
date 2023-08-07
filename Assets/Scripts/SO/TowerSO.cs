@@ -1,8 +1,7 @@
 // Last edited by: Vasco
 // Project: vascoptorres.Main
 // File: TowerSO.cs
-// Created: 04/08/2023 20:30
-// Last edited: 06/08/2023 11:10
+// Last edited: 07/08/2023 23:22
 
 using System.Collections.Generic;
 using Sirenix.OdinInspector;
@@ -17,6 +16,9 @@ public class TowerSO : SerializedScriptableObject{
     private Sprite _sprite;
 
     [SerializeField]
+    private GameObject _gamePrefab;
+
+    [SerializeField]
     private Dictionary<int, TowerLevelDetails> _towerLevelDetails;
 
     public string Name{
@@ -29,6 +31,11 @@ public class TowerSO : SerializedScriptableObject{
         private set => _sprite = value;
     }
 
+    public GameObject GamePrefab{
+        get => _gamePrefab;
+        private set => _gamePrefab = value;
+    }
+
     public Dictionary<int, TowerLevelDetails> TowerLevelDetails{
         get => _towerLevelDetails;
         private set => _towerLevelDetails = value;
@@ -36,5 +43,9 @@ public class TowerSO : SerializedScriptableObject{
 
     public TowerLevelDetails GetTowerLevelDetails(int level){
         return TowerLevelDetails[level];
+    }
+
+    public TowerLevelDetails GetFirstTowerLevelDetails(){
+        return GetTowerLevelDetails(1);
     }
 }
