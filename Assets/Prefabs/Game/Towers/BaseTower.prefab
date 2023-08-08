@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 6881966322275818865}
   - component: {fileID: 5250161232803433397}
   - component: {fileID: 8525806898267812301}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: BaseTower
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49,6 +49,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _towerRangeTransform: {fileID: 1141157775141683086}
+  _enemiesInRange: []
 --- !u!212 &6881966322275818865
 SpriteRenderer:
   m_ObjectHideFlags: 0

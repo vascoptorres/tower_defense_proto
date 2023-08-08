@@ -21,7 +21,7 @@ MonoBehaviour:
     PrefabModificationsReferencedUnityObjects: []
     PrefabModifications: []
     SerializationNodes: []
-  _gold: 10
-  _hp: 20
+  _gold: 0
+  _hp: 18
   _goldUpdated: {fileID: 11400000, guid: 050b0b375ec72d6479a37b52ca1c2a3d, type: 2}
   _hpUpdated: {fileID: 11400000, guid: 4ce659a4b6d8c7e47a36ed8e988b5505, type: 2}

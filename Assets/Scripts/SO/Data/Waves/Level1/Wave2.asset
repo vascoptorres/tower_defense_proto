@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 691b833607fd40848902609a039e1deb, type: 3}
+  m_Name: Wave2
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  _waveEnemies:
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 1
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 1.4
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 1.8
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 2.2
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 2.6
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 3
+  - _enemyDetails: {fileID: 11400000, guid: e92d2c00c1893ae409aa180c8981f470, type: 2}
+    _spawnTime: 3.6
+  - _enemyDetails: {fileID: 11400000, guid: e92d2c00c1893ae409aa180c8981f470, type: 2}
+    _spawnTime: 4.2
+  - _enemyDetails: {fileID: 11400000, guid: e92d2c00c1893ae409aa180c8981f470, type: 2}
+    _spawnTime: 4.8
+  - _enemyDetails: {fileID: 11400000, guid: e92d2c00c1893ae409aa180c8981f470, type: 2}
+    _spawnTime: 5.4
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 6
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 6.4
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 6.8
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 7.2
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 7.6
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 8
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 9
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 9.2
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 9.4
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 9.6
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 9.8
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 10
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 10.2
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 10.4
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 10.6
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 10.8
+  - _enemyDetails: {fileID: 11400000, guid: f90f0ad61546f0c49b5a6115dc3a5204, type: 2}
+    _spawnTime: 11
+  - _enemyDetails: {fileID: 11400000, guid: e92d2c00c1893ae409aa180c8981f470, type: 2}
+    _spawnTime: 12
+  - _enemyDetails: {fileID: 11400000, guid: e92d2c00c1893ae409aa180c8981f470, type: 2}
+    _spawnTime: 12.4
+  - _enemyDetails: {fileID: 11400000, guid: e92d2c00c1893ae409aa180c8981f470, type: 2}
+    _spawnTime: 12.8
+  - _enemyDetails: {fileID: 11400000, guid: e92d2c00c1893ae409aa180c8981f470, type: 2}
+    _spawnTime: 13.2
+  - _enemyDetails: {fileID: 11400000, guid: e92d2c00c1893ae409aa180c8981f470, type: 2}
+    _spawnTime: 13.6
+  - _enemyDetails: {fileID: 11400000, guid: e92d2c00c1893ae409aa180c8981f470, type: 2}
+    _spawnTime: 14
+  - _enemyDetails: {fileID: 11400000, guid: e92d2c00c1893ae409aa180c8981f470, type: 2}
+    _spawnTime: 14.4
+  - _enemyDetails: {fileID: 11400000, guid: e92d2c00c1893ae409aa180c8981f470, type: 2}
+    _spawnTime: 14.8
+  - _enemyDetails: {fileID: 11400000, guid: e92d2c00c1893ae409aa180c8981f470, type: 2}
+    _spawnTime: 15.2

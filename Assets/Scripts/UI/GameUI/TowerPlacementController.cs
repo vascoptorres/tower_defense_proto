@@ -1,7 +1,7 @@
 // Last edited by: Vasco
 // Project: vascoptorres.Main
 // File: TowerPlacementController.cs
-// Last edited: 07/08/2023 23:22
+// Last edited: 08/08/2023 20:23
 
 using Sirenix.OdinInspector;
 using UnityEngine;
@@ -35,7 +35,6 @@ public class TowerPlacementController : MonoBehaviour{
         _currentSpawnedTower.position = GetMousePosition();
 
         if (Input.GetMouseButtonDown(0)){
-            Debug.Log($"Clicked, can be placed: {_currentSpawnedTowerPlacementUtil.CanBePlaced}");
             if (_currentSpawnedTowerPlacementUtil.CanBePlaced &&
                 RemoveGoldEvent.Raise(_currentTowerDetails.GetFirstTowerLevelDetails().Cost)){
                 _currentSpawnedTowerPlacementUtil.PlaceTower();

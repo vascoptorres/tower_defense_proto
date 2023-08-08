@@ -52,7 +52,7 @@ MonoBehaviour:
       Data: 1.5
     - Name: _fireRate
       Entry: 4
-      Data: 2
+      Data: 3
     - Name: _cost
       Entry: 3
       Data: 80
